@@ -1,0 +1,47 @@
+@charset "UTF-8";
+/* ----------- *Fonts - package ------------ */
+@font-face {
+  font-family: "MontserratRegular";
+  src: url("../fonts/MontserratRegular/MontserratRegular.eot");
+  src: url("../fonts/MontserratRegular/MontserratRegular.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/MontserratRegular/MontserratRegular.woff") format("woff"),
+  url("../fonts/MontserratRegular/MontserratRegular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face {
+  font-family: "MontserratBold";
+  src: url("../fonts/MontserratBold/MontserratBold.eot");
+  src: url("../fonts/MontserratBold/MontserratBold.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/MontserratBold/MontserratBold.woff") format("woff"),
+  url("../fonts/MontserratBold/MontserratBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face {
+  font-family: "ArvoRegular";
+  src: url("../fonts/ArvoRegular/ArvoRegular.eot");
+  src: url("../fonts/ArvoRegular/ArvoRegular.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/ArvoRegular/ArvoRegular.woff") format("woff"),
+  url("../fonts/ArvoRegular/ArvoRegular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face {
+  font-family: "ArvoBold";
+  src: url("../fonts/ArvoBold/ArvoBold.eot");
+  src: url("../fonts/ArvoBold/ArvoBold.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/ArvoBold/ArvoBold.woff") format("woff"),
+  url("../fonts/ArvoBold/ArvoBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face {
+  font-family: "OpenSansRegular";
+  src: url("../fonts/OpenSansRegular/OpenSansRegular.eot");
+  src: url("../fonts/OpenSansRegular/OpenSansRegular.eot?#iefix")format("embedded-opentype"),
+  url("../fonts/OpenSansRegular/OpenSansRegular.woff") format("woff"),
+  url("../fonts/OpenSansRegular/OpenSansRegular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: normal;
+}
